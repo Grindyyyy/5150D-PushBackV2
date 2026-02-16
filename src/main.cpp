@@ -174,7 +174,7 @@ void initialize() {
 			dlib::Pose2d pose = robor.odom.get_position();
 			print_coords(robor);
 			print_specifications(intake, robor);
-		//	update_battery();
+		//	update_battery(); a
 			pros::delay(100);  // Increased from 20ms to 100ms to reduce blocking I/O frequency
 		}
 	});
